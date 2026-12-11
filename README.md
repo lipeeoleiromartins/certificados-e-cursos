@@ -9,3 +9,4 @@
 | **Introdução à Ciência de Dados** | Santander Open Academy | 6h | - |
 | **Fundamentos de Segurança Cibernética** | Santander Open Academy | 1.5h | - |
 | **Administrando Banco de Dados** | Fundação Bradesco | 15h | `ABA8BDAB-5626-4461-97BF-BBC9D5DC7DEC` |
+| **Santander - Crie seu Assistente de IA** | DIO / Santander | 20h | `0NRK9QEN` |
